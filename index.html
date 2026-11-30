@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<title>Пхукет, 1–14 марта</title>
+<title>Пхукет или Фукуок, март</title>
 <style>
 :root{--bg:#0F1115;--card:#17191F;--line:rgba(255,255,255,.09);--text:#F5F5F7;--muted:rgba(245,245,247,.66);--gold:#D4AF37;--gold2:#F3DC8C;--ink:#17140A;--blue:#9DBBFF;--green:#6FDDA5;--red:#FF8A8E;color-scheme:dark}
 *{box-sizing:border-box}
@@ -66,11 +66,11 @@ footer{margin-top:34px;font-size:14px;color:var(--muted)}
 </head>
 <body>
 <main class="wrap">
-<h1>Пхукет, 1–14 марта</h1>
+<h1>Пхукет или Фукуок</h1>
 <p class="muted">Отели 5★ с перелётом Air Astana из Астаны. Выбери, сколько человек едет, и цены пересчитаются.</p>
 <div class="facts">
-  <span class="fact"><b>Туда:</b> пн 1 марта, 21:20 → 07:25</span>
-  <span class="fact"><b>Обратно:</b> вс 14 марта, 09:20 → 16:10</span>
+  <span class="fact"><b>Пхукет:</b> 1 марта 21:20 → 14 марта 16:10</span>
+  <span class="fact"><b>Фукуок:</b> 2 марта 21:35 → 15 марта 16:05</span>
   <span class="fact"><b>12 ночей</b>, прямой рейс</span>
   <span class="fact"><b>В цене:</b> перелёт, багаж 23 кг, отель, питание, трансфер, страховка</span>
 </div>
@@ -83,13 +83,14 @@ footer{margin-top:34px;font-size:14px;color:var(--muted)}
 </section>
 
 <div class="bar">
-  <div class="seg" id="flt"><button data-v="fit" aria-pressed="true">Подходят</button><button data-v="all" aria-pressed="false">Все 6 отелей</button></div>
+  <div class="seg" id="place"><button data-v="all" aria-pressed="true">Оба острова</button><button data-v="p" aria-pressed="false">Пхукет</button><button data-v="f" aria-pressed="false">Фукуок</button></div>
+  <div class="seg" id="flt"><button data-v="fit" aria-pressed="true">Подходят</button><button data-v="all" aria-pressed="false">Все отели</button></div>
   <div class="seg" id="srt"><button data-v="rec" aria-pressed="true">Сначала лучшие</button><button data-v="price" aria-pressed="false">Дешевле</button><button data-v="sea" aria-pressed="false">Ближе к морю</button></div>
 </div>
 <div class="list" id="list" aria-live="polite"></div>
 
 <h2>Сравнение одной таблицей</h2>
-<div class="scroll"><table><thead><tr><th>Отель</th><th>Цена на всех</th><th>На человека</th><th>До моря</th><th>До Бангла-роуд</th><th>Booking</th><th>Пляж / место (ht.kz)</th></tr></thead><tbody id="tb"></tbody></table></div>
+<div class="scroll"><table><thead><tr><th>Отель</th><th>Цена на всех</th><th>На человека</th><th>До моря</th><th>Людное место</th><th>Booking</th><th>Пляж / место (ht.kz)</th></tr></thead><tbody id="tb"></tbody></table></div>
 
 <h2>Если покупать перелёт и отель отдельно</h2>
 <p class="muted" style="margin-bottom:12px">Пример на Radisson RED, номера на двоих. Пакет выгоднее: в нём уже есть багаж и трансфер.</p>
@@ -101,73 +102,81 @@ footer{margin-top:34px;font-size:14px;color:var(--muted)}
 
 <h2>Что важно знать</h2>
 <div class="card note"><ul>
-  <li><b>Цены сняты 30 ноября 2026</b> на ht.kz, у туров пометка «мало мест». Перед оплатой открой тур и проверь цену.</li>
-  <li>Цена на странице брони проверена: Radisson RED на двоих и на троих, Grand Mercure, Paradox, The Marin и Le Méridien на двоих. Marina Gallery и остальные номера на троих взяты из списка туров.</li>
-  <li>Рейсы на странице брони видны у Radisson RED, Grand Mercure и Le Méridien. У остальных в списке туров указаны Air Astana и даты 1–14 марта.</li>
+  <li><b>Цены сняты 30 ноября 2026</b> на ht.kz, у части туров пометка «мало мест». Перед оплатой открой тур и проверь цену.</li>
+  <li>Рейсы и цена видны на странице брони: Radisson RED и Seashells (на двоих и на троих), Grand Mercure, Le Méridien, Sonasea и Premier Residences (на двоих).</li>
+  <li>У Paradox и The Marin страница брони подтвердила цену на двоих, а Air Astana указана в списке туров. Marina Gallery и остальные номера на троих взяты из списка туров.</li>
+  <li>Цены с ужином взяты из списка туров. Для Фукуока их не проверял, показан завтрак.</li>
   <li>Все цены за взрослых. С детьми будет другая сумма.</li>
-  <li>Ужины (завтрак + ужин) взяты из списка туров.</li>
+  <li>С Фукуока обратный рейс 15 марта, это праздничный день.</li>
   <li>Ориентир для сравнения: тур на Хайнань, 805 380 ₸ на человека.</li>
 </ul></div>
 <footer>Страница только показывает варианты и ничего не бронирует.</footer>
 </main>
 <script>
-const U='https://ht.kz/new/hotel/thailand/phuket/';
+const U='https://ht.kz/new/hotel/';
+const P={p:{n:'Пхукет',d:'1–14 марта',u:'thailand/phuket/',from:'2027-03-01'},f:{n:'Фукуок',d:'2–15 марта',u:'vietnam/phu-quoc/',from:'2027-03-02'}};
 const H=[
-{id:'red',name:'Radisson RED Patong Beach',area:'Патонг, центр',fit:1,best:1,bb:[1673014,2471707],hb:[1942822,2875397],sea:200,bangla:'0,7 км',bk:'8,7',sc:'8,6 / 10,0',
- pro:['Центр Патонга: кафе, магазины, прогулки пешком','Самый дешёвый из подходящих'],con:['Номер «Стандарт» без балкона','Вечером в Патонге шумно'],slug:'radisson-red-patong',hid:106773,map:'Radisson RED Phuket Patong Beach'},
-{id:'gm',name:'Grand Mercure Phuket Patong',area:'Патонг, центр',fit:1,bb:[1922382,2732828],hb:[2449223,3522323],sea:300,bangla:'0,6 км',bk:'8,4',sc:'9,4 / 9,4',
+{id:'red',pl:'p',name:'Radisson RED Patong Beach',area:'Патонг, центр',fit:1,best:1,bb:[1673014,2471707],hb:[1942822,2875397],sea:200,seaTxt:'200 м',seaOk:1,crowd:'Людное место',cOk:1,where:'0,7 км до Бангла-роуд',bk:'8,7',sc:'8,6 / 10,0',
+ pro:['Центр Патонга: кафе, магазины, прогулки пешком','Самый дешёвый из подходящих на Пхукете'],con:['Номер «Стандарт» без балкона','Вечером в Патонге шумно'],slug:'radisson-red-patong',hid:106773,map:'Radisson RED Phuket Patong Beach'},
+{id:'sea',pl:'f',name:'Seashells Phu Quoc',area:'город Дуонг-Донг',fit:1,bb:[1622612,2340252],hb:null,sea:260,seaTxt:'песчаный пляж',seaOk:1,crowd:'Город рядом',cOk:1,where:'в городе, рядом храм Кау (400 м)',bk:'8,6',sc:'8,2 / 9,8',
+ pro:['Самый дешёвый из подходящих','В городе, до аэропорта 6 км','В отзывах хвалят место и ночной рынок'],con:['Точное расстояние до моря не нашёл','Номер с видом на город'],slug:'seashells-hotel-spa-phu-quoc',hid:24854,map:'Seashells Phu Quoc Hotel & Spa'},
+{id:'gm',pl:'p',name:'Grand Mercure Phuket Patong',area:'Патонг, центр',fit:1,bb:[1922382,2732828],hb:[2449223,3522323],sea:300,seaTxt:'300 м',seaOk:1,crowd:'Людное место',cOk:1,where:'0,6 км до Бангла-роуд',bk:'8,4',sc:'9,4 / 9,4',
  pro:['Ближе всех к Бангла-роуд','Номер с балконом, 3 бассейна'],con:['Дороже Radisson RED','Вечером в Патонге шумно'],slug:'grand-mercure-phuket-patong',hid:7566,map:'Grand Mercure Phuket Patong'},
-{id:'par',name:'Paradox Resort Phuket',area:'Карон',fit:1,bb:[1921871,2865688],hb:[2297967,3429832],sea:200,bangla:'7,2 км до ТЦ Jungceylon в Патонге',bk:'8,9',sc:'9,6 / 10,0',
- pro:['Лучшие оценки пляжа и места','Большая зелёная территория, спокойнее'],con:['До Патонга на такси','Номер на троих здесь вилла, он дороже'],slug:'movenpick-resort-and-spa-karon-beach-phuket',hid:13492,map:'Paradox Resort Phuket Karon'},
-{id:'mar',name:'The Marin Phuket Kamala',area:'Камала',fit:0,bb:[1826825,2625518],hb:[2288258,3317412],sea:150,bangla:'10 км',bk:'8,5',sc:'9,2 / 9,0',
+{id:'par',pl:'p',name:'Paradox Resort Phuket',area:'Карон',fit:1,bb:[1921871,2865688],hb:[2297967,3429832],sea:200,seaTxt:'200 м',seaOk:1,crowd:'Людно, но спокойнее',cOk:1,where:'7,2 км до ТЦ Jungceylon',bk:'8,9',sc:'9,6 / 10,0',
+ pro:['Лучшие оценки пляжа и места','Большая зелёная территория'],con:['До Патонга на такси','Номер на троих здесь вилла, он дороже'],slug:'movenpick-resort-and-spa-karon-beach-phuket',hid:13492,map:'Paradox Resort Phuket Karon'},
+{id:'son',pl:'f',name:'Best Western Premier Sonasea',area:'пляж Лонг-Бич',fit:1,bb:[1825590,2786280],hb:null,sea:0,seaTxt:'на пляже Лонг-Бич',seaOk:1,crowd:'В отзывах ночной рынок',cOk:1,where:'8 км от аэропорта',bk:'8,1',sc:'9,2 / 9,6',
+ pro:['На пляже, балкон, бассейн-лагуна 300 м'],con:['Booking ниже остальных, 8,1','Номер на троих заметно дороже'],slug:'best-western-premier-sonasea-phu-quoc-resort',hid:35244,map:'Best Western Premier Sonasea Phu Quoc'},
+{id:'pre',pl:'f',name:'Premier Residences Emerald Bay',area:'пляж Кхем, юг',fit:0,bb:[1716744,2522458],hb:null,sea:0,seaTxt:'первая линия',seaOk:1,crowd:'Людность не проверена',cOk:0,where:'19 км от аэропорта',bk:'7,9',sc:'9,8 / 9,6',
+ pro:['Первая линия, песчаный пляж, балкон'],con:['Booking 7,9','Далеко от города и аэропорта'],slug:'premier-residences-phu-quoc-emerald-bay',hid:35332,map:'Premier Residences Phu Quoc Emerald Bay'},
+{id:'mar',pl:'p',name:'The Marin Phuket Kamala',area:'Камала',fit:0,bb:[1826825,2625518],hb:[2288258,3317412],sea:150,seaTxt:'150 м',seaOk:1,crowd:'В стороне от центра',cOk:0,where:'10 км до Бангла-роуд',bk:'8,5',sc:'9,2 / 9,0',
  pro:['Отель 2023 года, детские бассейны'],con:['Магазины далеко, нужно такси','К пляжу через дорогу в 4 полосы'],slug:'the-marin-phuket-kamala-beach',hid:85835,map:'The Marin Phuket Kamala'},
-{id:'gal',name:'Marina Gallery Kalim Bay',area:'Калим, рядом с Патонгом',fit:0,bb:[1346485,2086924],hb:[1576946,2433382],sea:200,seaNote:'200 м по Booking, но отель на горке',bangla:'2,9 км',bk:'8,7',sc:'6,8 / 7,6',
+{id:'gal',pl:'p',name:'Marina Gallery Kalim Bay',area:'Калим, рядом с Патонгом',fit:0,bb:[1346485,2086924],hb:[1576946,2433382],sea:200,seaTxt:'200 м, но отель на горке',seaOk:0,crowd:'В стороне от центра',cOk:0,where:'2,9 км до Бангла-роуд',bk:'8,7',sc:'6,8 / 7,6',
  pro:['Самый дешёвый'],con:['Отель на горке, до пляжа шаттл','7-Eleven в 5–7 минутах, обратно в гору'],slug:'marina-gallery-resort-kacha-kalim-bay',hid:45216,map:'Marina Gallery Resort Kacha Kalim Bay'},
-{id:'mer',name:'Le Méridien Mai Khao',area:'Май Кхао, север',fit:0,bb:[1771126,2574929],hb:[2080281,3038917],sea:0,seaNote:'первая линия',bangla:'север острова, далеко',bk:'8,7',sc:'8,8 / 8,4',
+{id:'mer',pl:'p',name:'Le Méridien Mai Khao',area:'Май Кхао, север',fit:0,bb:[1771126,2574929],hb:[2080281,3038917],sea:0,seaTxt:'первая линия',seaOk:1,crowd:'В стороне от центра',cOk:0,where:'север острова, далеко',bk:'8,7',sc:'8,8 / 8,4',
  pro:['Отель прямо на пляже'],con:['Вдали от людных мест','До Камалы и Сурина до 40 минут на машине'],slug:'holiday-inn-resort-phuket-mai-khao-beach',hid:387,map:'Le Meridien Phuket Mai Khao Beach Resort'}
 ];
 const REF=805380;
-const S={t:9,s:6,meal:'bb',room:'two',flt:'fit',srt:'rec'};
+const S={t:9,s:6,meal:'bb',room:'two',flt:'fit',srt:'rec',place:'all'};
 const f=n=>Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' ₸';
 // n человек -> номера на двоих (a) и на троих (b)
 function rooms(n,p,mode){let best=null;for(let b=0;b*3<=n;b++){const r=n-3*b;if(r%2)continue;const a=r/2,c=a*p[0]+b*p[1];if(!best||(mode==='min'?c<best.c:b<best.b))best={a,b,c}}return best}
-function calc(h,s){const p=h[s.meal],rest=s.t-s.s;
+function calc(h,s){const p=h[s.meal]||h.bb,rest=s.t-s.s;
  const all=rooms(s.t,p,s.room);
  if(s.s===1||rest===1||s.s===0||rest===0){return {total:all.c,a:all.a,b:all.b,split:null,solo:(s.s===1||rest===1)}}
  const x=rooms(s.s,p,s.room),y=rooms(rest,p,s.room);
  return {total:x.c+y.c,a:x.a+y.a,b:x.b+y.b,split:[x.c,y.c],solo:false}}
 const rt=r=>[r.a?r.a+' на двоих':'',r.b?r.b+' на троих':''].filter(Boolean).join(' + ');
-const link=(h,n)=>U+h.slug+'?hotelId='+h.hid+'&dateFrom=2027-03-01&dateTo=2027-03-01&daysFrom=14&daysTo=14&adult='+n+'&child=0&childAges=&hotelsSearch=0&departCity=2&operators=&airlines=';
-const sea=h=>h.seaNote||(h.sea+' м');
+const link=(h,n)=>U+P[h.pl].u+h.slug+'?hotelId='+h.hid+'&dateFrom='+P[h.pl].from+'&dateTo='+P[h.pl].from+'&daysFrom=14&daysTo=14&adult='+n+'&child=0&childAges=&hotelsSearch=0&departCity=2&operators=&airlines=';
+const sea=h=>h.seaTxt;
 const vs=x=>{const d=Math.round((x/REF-1)*100);return d===0?'как ориентир':(d>0?'на '+d+'% дороже ориентира':'на '+(-d)+'% дешевле ориентира')};
 function card(h){const r=calc(h,S),pp=r.total/S.t,rest=S.t-S.s;
- const share='https://wa.me/?text='+encodeURIComponent('Пхукет, 1–14 марта, 12 ночей, Air Astana\n'+h.name+' 5★, '+h.area+'\nНа '+S.t+' чел.: '+f(r.total)+' ('+f(pp)+' на человека)\n'+link(h,2));
+ const share='https://wa.me/?text='+encodeURIComponent(P[h.pl].n+', '+P[h.pl].d+', 12 ночей, Air Astana\n'+h.name+' 5★, '+h.area+'\nНа '+S.t+' чел.: '+f(r.total)+' ('+f(pp)+' на человека)\n'+link(h,2));
  return '<article class="card'+(h.best?' best':'')+'"><div class="tags">'+(h.best?'<span class="tag gold">Лучший вариант</span>':'')+
- '<span class="tag '+(h.sea<=300&&h.id!=='gal'?'ok':'no')+'">До моря: '+sea(h)+'</span><span class="tag '+(h.id==='red'||h.id==='gm'||h.id==='par'?'ok':'no')+'">'+(h.id==='red'||h.id==='gm'?'Людное место':h.id==='par'?'Людно, но спокойнее':'В стороне от центра')+'</span></div>'+
+ '<span class="tag">'+P[h.pl].n+', '+P[h.pl].d+'</span><span class="tag '+(h.seaOk?'ok':'no')+'">Море: '+sea(h)+'</span><span class="tag '+(h.cOk?'ok':'no')+'">'+h.crowd+''+'</span></div>'+
  '<div><h3>'+h.name+' 5★</h3><p class="muted">'+h.area+' · Booking '+h.bk+'</p></div>'+
  '<div><div class="sum">'+f(r.total)+'</div><p class="muted">на '+S.t+' чел. · '+f(pp)+' на человека, '+vs(pp)+'</p></div>'+
  '<div class="split"><div class="row"><span>Номера</span><b>'+rt(r)+'</b></div>'+
  (r.split?'<div class="row"><span>Общий счёт, '+S.s+' чел.</span><b>'+f(r.split[0])+'</b></div><div class="row"><span>Остальные, '+rest+' чел.</span><b>'+f(r.split[1])+'</b></div><div class="row muted"><span>с каждого из остальных</span><b>'+f(r.split[1]/rest)+'</b></div>':'')+
- (r.solo?'<div class="muted">Цена для одного человека не проверена, считаю всех вместе.</div>':'')+'</div>'+
+ (S.meal==='hb'&&!h.hb?'<div class="muted">Цена с ужином для этого отеля не проверена, показана с завтраком.</div>':'')+(r.solo?'<div class="muted">Цена для одного человека не проверена, считаю всех вместе.</div>':'')+'</div>'+
  '<ul>'+h.pro.map(x=>'<li>'+x+'</li>').join('')+'</ul><ul class="muted">'+h.con.map(x=>'<li>'+x+'</li>').join('')+'</ul>'+
  '<div class="acts"><a class="btn main" href="'+link(h,2)+'" target="_blank" rel="noopener noreferrer">Фото и тур на двоих</a><a class="btn" href="'+link(h,3)+'" target="_blank" rel="noopener noreferrer">Тур на троих</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(h.map)+'" target="_blank" rel="noopener noreferrer">На карте</a><a class="btn" style="grid-column:1/-1" href="'+share+'" target="_blank" rel="noopener noreferrer">Отправить в WhatsApp</a></div></article>'}
 function draw(){
- const L=H.filter(h=>S.flt==='all'||h.fit);
+ const inP=h=>S.place==='all'||h.pl===S.place;const L=H.filter(h=>inP(h)&&(S.flt==='all'||h.fit));
  const k=h=>S.srt==='price'?calc(h,S).total:S.srt==='sea'?h.sea:H.indexOf(h);
  L.sort((x,y)=>k(x)-k(y));
  document.getElementById('list').innerHTML=L.map(card).join('');
- document.getElementById('tb').innerHTML=[...H].sort((x,y)=>calc(x,S).total-calc(y,S).total).map(h=>{const r=calc(h,S);return '<tr'+(h.best?' class="best"':'')+'><th scope="row">'+h.name+'<br><span class="muted" style="font-weight:400">'+h.area+'</span></th><td class="n"><b>'+f(r.total)+'</b></td><td class="n">'+f(r.total/S.t)+'</td><td>'+sea(h)+'</td><td>'+h.bangla+'</td><td class="n">'+h.bk+'</td><td class="n">'+h.sc+'</td></tr>'}).join('');
+ document.getElementById('tb').innerHTML=H.filter(inP).sort((x,y)=>calc(x,S).total-calc(y,S).total).map(h=>{const r=calc(h,S);return '<tr'+(h.best?' class="best"':'')+'><th scope="row">'+h.name+'<br><span class="muted" style="font-weight:400">'+P[h.pl].n+', '+h.area+'</span></th><td class="n"><b>'+f(r.total)+'</b></td><td class="n">'+f(r.total/S.t)+'</td><td>'+sea(h)+'</td><td>'+h.where+'</td><td class="n">'+h.bk+'</td><td class="n">'+h.sc+'</td></tr>'}).join('');
  tv.textContent=S.t;sv.textContent=S.s;
  tm.disabled=S.t<=2;tp.disabled=S.t>=12;sm.disabled=S.s<=0;sp.disabled=S.s>=S.t;
- for(const g of ['meal','room','flt','srt'])for(const b of document.getElementById(g).children)b.setAttribute('aria-pressed',b.dataset.v===S[g]);
+ for(const g of ['meal','room','flt','srt','place'])for(const b of document.getElementById(g).children)b.setAttribute('aria-pressed',b.dataset.v===S[g]);
  try{localStorage.setItem('phuket',JSON.stringify(S))}catch(e){}
 }
 const $=id=>document.getElementById(id);
 const tv=$('tv'),sv=$('sv'),tm=$('tm'),tp=$('tp'),sm=$('sm'),sp=$('sp');
 tm.onclick=()=>{S.t--;S.s=Math.min(S.s,S.t);draw()};tp.onclick=()=>{S.t++;draw()};
 sm.onclick=()=>{S.s--;draw()};sp.onclick=()=>{S.s++;draw()};
-for(const g of ['meal','room','flt','srt'])for(const b of $(g).children)b.onclick=()=>{S[g]=b.dataset.v;draw()};
-try{const v=JSON.parse(localStorage.getItem('phuket')||'null');if(v&&v.t>=2&&v.t<=12&&v.s>=0&&v.s<=v.t)for(const g of ['t','s','meal','room','flt','srt'])if(v[g]!=null)S[g]=v[g]}catch(e){}
+for(const g of ['meal','room','flt','srt','place'])for(const b of $(g).children)b.onclick=()=>{S[g]=b.dataset.v;draw()};
+try{const v=JSON.parse(localStorage.getItem('phuket')||'null');if(v&&v.t>=2&&v.t<=12&&v.s>=0&&v.s<=v.t)for(const g of ['t','s','meal','room','flt','srt','place'])if(v[g]!=null)S[g]=v[g]}catch(e){}
 draw();
 </script>
 </body>
