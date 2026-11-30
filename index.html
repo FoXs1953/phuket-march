@@ -77,7 +77,8 @@ footer{margin-top:34px;font-size:14px;color:var(--muted)}
 
 <section class="panel" aria-label="Расчёт">
   <div><div class="lab">Взрослых</div><div class="step"><button id="am" aria-label="Меньше взрослых">−</button><output id="av">7</output><button id="ap" aria-label="Больше взрослых">+</button></div></div>
-  <div><div class="lab">Детей (цены на 8 лет)</div><div class="step"><button id="cm" aria-label="Меньше детей">−</button><output id="cv">3</output><button id="cp" aria-label="Больше детей">+</button></div></div>
+  <div><div class="lab">Детей до 10 лет</div><div class="step"><button id="cm" aria-label="Меньше детей до 10 лет">−</button><output id="cv">2</output><button id="cp" aria-label="Больше детей до 10 лет">+</button></div></div>
+  <div><div class="lab">Детей 12 лет и старше</div><div class="step"><button id="em" aria-label="Меньше детей 12 лет и старше">−</button><output id="ev">1</output><button id="ep" aria-label="Больше детей 12 лет и старше">+</button></div></div>
   <div><div class="lab">Питание</div><div class="seg" id="meal"><button data-v="bb" aria-pressed="true">Завтрак</button><button data-v="hb" aria-pressed="false">Завтрак + ужин</button></div></div>
   <div><div class="lab">Как селимся</div><div class="seg" id="room"><button data-v="min" aria-pressed="true">Как дешевле</button><button data-v="two" aria-pressed="false">По двое</button></div></div>
 </section>
@@ -94,7 +95,7 @@ footer{margin-top:34px;font-size:14px;color:var(--muted)}
 
 <h2>Если покупать перелёт и отель отдельно</h2>
 <div class="card note"><ul>
-  <li><b>Перелёт Air Astana на Пхукет, 7 взрослых и 3 детей: 4 362 453 ₸</b> без багажа. Это два заказа по 5 человек (4+1 и 3+2), потому что Google Авиабилеты считают максимум 9 человек за раз. Если брать всех сразу, может выйти дороже.</li>
+  <li><b>Перелёт Air Astana на Пхукет на всех десятерых: 4 540 192 ₸</b> без багажа. Это два заказа по 5 человек (в каждом 4 взрослых тарифа и 1 детский), потому что Google Авиабилеты считают максимум 9 человек за раз. Если брать всех сразу, может выйти дороже. Если в поездке будет ещё 11 лет, а не 12: 4 362 453 ₸.</li>
   <li><b>Отель отдельно:</b> Radisson RED на Booking для 7 взрослых и 3 детей (5 номеров) на эти даты недоступен, поэтому общую сумму отдельно посчитать нельзя.</li>
   <li>Для 9 взрослых отдельно выходило дороже: перелёт 4 674 465 ₸ + отель 3 679 585 ₸ = 8 354 050 ₸, а пакетом 7 490 749 ₸.</li>
 </ul></div>
@@ -105,8 +106,8 @@ footer{margin-top:34px;font-size:14px;color:var(--muted)}
   <li>Рейсы и цена видны на странице брони: Radisson RED (на двоих, на троих и 2 взрослых + ребёнок), Seashells (на двоих и на троих), Grand Mercure, Le Méridien, Sonasea и Premier Residences (на двоих).</li>
   <li>У Paradox и The Marin страница брони подтвердила цену на двоих, а Air Astana указана в списке туров. Marina Gallery, остальные номера на троих и остальные цены с детьми взяты из списка туров Air Astana.</li>
   <li>Цены с ужином взяты из списка туров. Для Фукуока их не проверял, показан завтрак.</li>
-  <li><b>Дети посчитаны по 8 лет.</b> Ребёнок 12 лет и старше обычно платит как взрослый (проверил 14 лет у Radisson RED). Детям 3–11 лет у Radisson RED цена одна, а в Paradox, Seashells и Sonasea четырёхлетний чуть дешевле. До 2 лет намного дешевле.</li>
-  <li>Если в номере один взрослый и ребёнок, с завтраком цена как за двух взрослых.</li>
+  <li><b>Ребёнок 12 лет считается как взрослый.</b> Номер «взрослый + ребёнок 12 лет» проверил во всех 9 отелях, «2 взрослых + ребёнок 12 лет» у Radisson RED и Seashells. Если в поездке будет ещё 11 лет, сумма с завтраком не изменится: этот ребёнок живёт в номере на двоих, а там цена одинаковая.</li>
+  <li><b>Дети до 10 лет посчитаны по 8 лет.</b> В Paradox, Seashells и Sonasea четырёхлетний в номере с двумя взрослыми дешевле, до 2 лет намного дешевле (проверил у Radisson RED).</li>
   <li>С Фукуока обратный рейс 15 марта, это праздничный день.</li>
   <li>Ориентир для сравнения: тур на Хайнань, 805 380 ₸ на человека.</li>
 </ul></div>
@@ -115,7 +116,7 @@ footer{margin-top:34px;font-size:14px;color:var(--muted)}
 <script>
 const U='https://ht.kz/new/hotel/';
 const P={p:{n:'Пхукет',d:'1–14 марта',u:'thailand/phuket/',from:'2027-03-01'},f:{n:'Фукуок',d:'2–15 марта',u:'vietnam/phu-quoc/',from:'2027-03-02'}};
-// bb/hb: цена номера [2 взр., 3 взр., 2 взр.+ребёнок 8 лет, 1 взр.+ребёнок 8 лет]
+// bb/hb: цена номера [2 взр., 3 взр., 2 взр.+ребёнок 8 лет, 1 взр.+ребёнок 8 лет, 1 взр.+12 лет, если отличается от 2 взр.]
 const H=[
 {id:'red',pl:'p',name:'Radisson RED Patong Beach',area:'Патонг, центр',fit:1,best:1,bb:[1673014,2471707,2413964,1673014],hb:[1942822,2875397,2750202,1875370],sea:200,seaTxt:'200 м',seaOk:1,crowd:'Людное место',cOk:1,where:'0,7 км до Бангла-роуд',bk:'8,7',sc:'8,6 / 10,0',
  pro:['Центр Патонга: кафе, магазины, прогулки пешком','Самый дешёвый из подходящих на Пхукете'],con:['Номер «Стандарт» без балкона','Вечером в Патонге шумно'],slug:'radisson-red-patong',hid:106773,map:'Radisson RED Phuket Patong Beach'},
@@ -125,7 +126,7 @@ const H=[
  pro:['Ближе всех к Бангла-роуд','Номер с балконом, 3 бассейна'],con:['Дороже Radisson RED','Вечером в Патонге шумно'],slug:'grand-mercure-phuket-patong',hid:7566,map:'Grand Mercure Phuket Patong'},
 {id:'par',pl:'p',name:'Paradox Resort Phuket',area:'Карон',fit:1,bb:[1921871,2865688,2865688,1921871],hb:[2297967,3429832,3335808,2203943],sea:200,seaTxt:'200 м',seaOk:1,crowd:'Людно, но спокойнее',cOk:1,where:'7,2 км до ТЦ Jungceylon',bk:'8,9',sc:'9,6 / 10,0',
  pro:['Лучшие оценки пляжа и места','Большая зелёная территория'],con:['До Патонга на такси','Номер на троих здесь вилла, он дороже'],slug:'movenpick-resort-and-spa-karon-beach-phuket',hid:13492,map:'Paradox Resort Phuket Karon'},
-{id:'son',pl:'f',name:'Best Western Premier Sonasea',area:'пляж Лонг-Бич',fit:1,bb:[1825590,2786280,2536110,1826055],hb:null,sea:0,seaTxt:'на пляже Лонг-Бич',seaOk:1,crowd:'В отзывах ночной рынок',cOk:1,where:'8 км от аэропорта',bk:'8,1',sc:'9,2 / 9,6',
+{id:'son',pl:'f',name:'Best Western Premier Sonasea',area:'пляж Лонг-Бич',fit:1,bb:[1825590,2786280,2536110,1826055,1826055],hb:null,sea:0,seaTxt:'на пляже Лонг-Бич',seaOk:1,crowd:'В отзывах ночной рынок',cOk:1,where:'8 км от аэропорта',bk:'8,1',sc:'9,2 / 9,6',
  pro:['На пляже, балкон, бассейн-лагуна 300 м'],con:['Booking ниже остальных, 8,1','Номер на троих заметно дороже'],slug:'best-western-premier-sonasea-phu-quoc-resort',hid:35244,map:'Best Western Premier Sonasea Phu Quoc'},
 {id:'pre',pl:'f',name:'Premier Residences Emerald Bay',area:'пляж Кхем, юг',fit:0,bb:[1716744,2522458,2239596,1716744],hb:null,sea:0,seaTxt:'первая линия',seaOk:1,crowd:'Людность не проверена',cOk:0,where:'19 км от аэропорта',bk:'7,9',sc:'9,8 / 9,6',
  pro:['Первая линия, песчаный пляж, балкон'],con:['Booking 7,9','Далеко от города и аэропорта'],slug:'premier-residences-phu-quoc-emerald-bay',hid:35332,map:'Premier Residences Phu Quoc Emerald Bay'},
@@ -137,27 +138,29 @@ const H=[
  pro:['Отель прямо на пляже'],con:['Вдали от людных мест','До Камалы и Сурина до 40 минут на машине'],slug:'holiday-inn-resort-phuket-mai-khao-beach',hid:387,map:'Le Meridien Phuket Mai Khao Beach Resort'}
 ];
 const REF=805380;
-const S={a:7,c:3,meal:'bb',room:'min',flt:'fit',srt:'rec',place:'all'};
+const S={a:7,e:1,c:2,meal:'bb',room:'min',flt:'fit',srt:'rec',place:'all'};
 const f=n=>Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' ₸';
-const T=[[2,0,'2 взрослых'],[3,0,'3 взрослых'],[2,1,'2 взрослых + ребёнок'],[1,1,'1 взрослый + ребёнок']];
-// перебор номеров: сколько каких нужно на a взрослых и c детей
+// [взрослых, детей до 10, детей 12+, подпись, номер цены в bb/hb]; 12 лет и старше по цене взрослого
+const T=[[2,0,0,'2 взрослых',0],[3,0,0,'3 взрослых',1],[2,1,0,'2 взрослых + ребёнок до 10',2],[1,1,0,'1 взрослый + ребёнок до 10',3],[1,0,1,'1 взрослый + ребёнок 12+',4],[2,0,1,'2 взрослых + ребёнок 12+',1]];
+const cost=(p,i)=>p[i]||p[0];
+// перебор номеров: сколько каких нужно на всю компанию
 function calc(h,s){const p=h[s.meal]||h.bb;let best=null;
- for(let w=0;w<=s.c;w++){const z=s.c-w;for(let y=0;3*y<=s.a;y++){const r=s.a-2*z-w-3*y;if(r<0||r%2)continue;
-  const k=[r/2,y,z,w],total=k.reduce((t,n,i)=>t+n*p[i],0),three=y+z;
+ for(let w=0;w<=s.c;w++)for(let u=0;u<=s.e;u++){const z=s.c-w,v=s.e-u;for(let y=0;3*y<=s.a;y++){const r=s.a-2*z-w-u-2*v-3*y;if(r<0||r%2)continue;
+  const k=[r/2,y,z,w,u,v],total=k.reduce((t,n,i)=>t+n*cost(p,T[i][4]),0),three=y+z+v;
   if(!best||(s.room==='min'?total<best.total:three<best.three||(three===best.three&&total<best.total)))best={k,total,three,p}}}
  return best}
 const pl=(n,a,b,c)=>n+' '+(n%10===1&&n%100!==11?a:n%10>1&&n%10<5&&(n%100<12||n%100>14)?b:c);
-const who=()=>pl(S.a,'взрослый','взрослых','взрослых')+(S.c?' и '+pl(S.c,'ребёнок','ребёнка','детей'):'');
+const who=()=>[pl(S.a,'взрослый','взрослых','взрослых'),S.e?pl(S.e,'ребёнок','ребёнка','детей')+' 12+':'',S.c?pl(S.c,'ребёнок','ребёнка','детей')+' до 10 лет':''].filter(Boolean).join(', ');
 const link=(h,n,k)=>U+P[h.pl].u+h.slug+'?hotelId='+h.hid+'&dateFrom='+P[h.pl].from+'&dateTo='+P[h.pl].from+'&daysFrom=14&daysTo=14&adult='+n+'&child='+(k?1:0)+'&childAges='+(k?8:'')+'&hotelsSearch=0&departCity=2&operators=&airlines=';
 const sea=h=>h.seaTxt;
 const vs=x=>{const d=Math.round((x/REF-1)*100);return d===0?'как ориентир':(d>0?'на '+d+'% дороже ориентира':'на '+(-d)+'% дешевле ориентира')};
-function card(h){const r=calc(h,S),n=S.a+S.c,pp=r.total/n;
+function card(h){const r=calc(h,S),n=S.a+S.e+S.c,pp=r.total/n;
  const share='https://wa.me/?text='+encodeURIComponent(P[h.pl].n+', '+P[h.pl].d+', 12 ночей, Air Astana\n'+h.name+' 5★, '+h.area+'\n'+who()+': '+f(r.total)+' ('+f(pp)+' на человека)\n'+link(h,2));
  return '<article class="card'+(h.best?' best':'')+'"><div class="tags">'+(h.best?'<span class="tag gold">Лучший вариант</span>':'')+
  '<span class="tag">'+P[h.pl].n+', '+P[h.pl].d+'</span><span class="tag '+(h.seaOk?'ok':'no')+'">Море: '+sea(h)+'</span><span class="tag '+(h.cOk?'ok':'no')+'">'+h.crowd+'</span></div>'+
  '<div><h3>'+h.name+' 5★</h3><p class="muted">'+h.area+' · Booking '+h.bk+'</p></div>'+
  '<div><div class="sum">'+f(r.total)+'</div><p class="muted">за всех: '+who()+' · '+f(pp)+' на человека, '+vs(pp)+'</p></div>'+
- '<div class="split">'+r.k.map((q,i)=>q?'<div class="row"><span>'+pl(q,'номер','номера','номеров')+': '+T[i][2]+'</span><b>'+f(q*r.p[i])+'</b></div>':'').join('')+
+ '<div class="split">'+r.k.map((q,i)=>q?'<div class="row"><span>'+pl(q,'номер','номера','номеров')+': '+T[i][3]+'</span><b>'+f(q*cost(r.p,T[i][4]))+'</b></div>':'').join('')+
  (S.meal==='hb'&&!h.hb?'<div class="muted">Цена с ужином для этого отеля не проверена, показана с завтраком.</div>':'')+'</div>'+
  '<ul>'+h.pro.map(x=>'<li>'+x+'</li>').join('')+'</ul><ul class="muted">'+h.con.map(x=>'<li>'+x+'</li>').join('')+'</ul>'+
  '<div class="acts"><a class="btn main" href="'+link(h,2)+'" target="_blank" rel="noopener noreferrer">Фото и тур на двоих</a><a class="btn" href="'+link(h,2,1)+'" target="_blank" rel="noopener noreferrer">Тур: двое + ребёнок</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(h.map)+'" target="_blank" rel="noopener noreferrer">На карте</a><a class="btn" style="grid-column:1/-1" href="'+share+'" target="_blank" rel="noopener noreferrer">Отправить в WhatsApp</a></div></article>'}
@@ -166,18 +169,19 @@ function draw(){
  const k=h=>S.srt==='price'?calc(h,S).total:S.srt==='sea'?h.sea:H.indexOf(h);
  L.sort((x,y)=>k(x)-k(y));
  document.getElementById('list').innerHTML=L.map(card).join('');
- document.getElementById('tb').innerHTML=H.filter(inP).sort((x,y)=>calc(x,S).total-calc(y,S).total).map(h=>{const r=calc(h,S);return '<tr'+(h.best?' class="best"':'')+'><th scope="row">'+h.name+'<br><span class="muted" style="font-weight:400">'+P[h.pl].n+', '+h.area+'</span></th><td class="n"><b>'+f(r.total)+'</b></td><td class="n">'+f(r.total/(S.a+S.c))+'</td><td>'+sea(h)+'</td><td>'+h.where+'</td><td class="n">'+h.bk+'</td><td class="n">'+h.sc+'</td></tr>'}).join('');
- av.textContent=S.a;cv.textContent=S.c;
- am.disabled=S.a<=2||S.a<=S.c;ap.disabled=S.a>=12;cm.disabled=S.c<=0;cp.disabled=S.c>=6||S.c>=S.a;
+ document.getElementById('tb').innerHTML=H.filter(inP).sort((x,y)=>calc(x,S).total-calc(y,S).total).map(h=>{const r=calc(h,S);return '<tr'+(h.best?' class="best"':'')+'><th scope="row">'+h.name+'<br><span class="muted" style="font-weight:400">'+P[h.pl].n+', '+h.area+'</span></th><td class="n"><b>'+f(r.total)+'</b></td><td class="n">'+f(r.total/(S.a+S.e+S.c))+'</td><td>'+sea(h)+'</td><td>'+h.where+'</td><td class="n">'+h.bk+'</td><td class="n">'+h.sc+'</td></tr>'}).join('');
+ av.textContent=S.a;cv.textContent=S.c;ev.textContent=S.e;
+ const full=S.c+S.e>=S.a;am.disabled=S.a<=2||full;ap.disabled=S.a>=12;cm.disabled=S.c<=0;cp.disabled=S.c>=6||full;em.disabled=S.e<=0;ep.disabled=S.e>=6||full;
  for(const g of ['meal','room','flt','srt','place'])for(const b of document.getElementById(g).children)b.setAttribute('aria-pressed',b.dataset.v===S[g]);
- try{localStorage.setItem('phuket2',JSON.stringify(S))}catch(e){}
+ try{localStorage.setItem('phuket3',JSON.stringify(S))}catch(e){}
 }
 const $=id=>document.getElementById(id);
-const av=$('av'),cv=$('cv'),am=$('am'),ap=$('ap'),cm=$('cm'),cp=$('cp');
+const av=$('av'),cv=$('cv'),am=$('am'),ap=$('ap'),cm=$('cm'),cp=$('cp'),ev=$('ev'),em=$('em'),ep=$('ep');
+em.onclick=()=>{S.e--;draw()};ep.onclick=()=>{S.e++;draw()};
 am.onclick=()=>{S.a--;draw()};ap.onclick=()=>{S.a++;draw()};
 cm.onclick=()=>{S.c--;draw()};cp.onclick=()=>{S.c++;draw()};
 for(const g of ['meal','room','flt','srt','place'])for(const b of $(g).children)b.onclick=()=>{S[g]=b.dataset.v;draw()};
-try{const v=JSON.parse(localStorage.getItem('phuket2')||'null');if(v&&v.a>=2&&v.a<=12&&v.c>=0&&v.c<=6&&v.c<=v.a)for(const g of ['a','c','meal','room','flt','srt','place'])if(v[g]!=null)S[g]=v[g]}catch(e){}
+try{const v=JSON.parse(localStorage.getItem('phuket3')||'null');if(v&&v.a>=2&&v.a<=12&&v.c>=0&&v.c<=6&&v.e>=0&&v.e<=6&&v.c+v.e<=v.a)for(const g of ['a','e','c','meal','room','flt','srt','place'])if(v[g]!=null)S[g]=v[g]}catch(e){}
 draw();
 </script>
 </body>
